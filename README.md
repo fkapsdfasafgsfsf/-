@@ -1,21 +1,16 @@
-S_DES/
-├── sdes/
-│   ├── __init__.py
-│   └── sdes.py              # S-DES 算法核心
-├── gui/
-│   ├── __init__.py
-│   └── gui.py               # 中文图形界面
-├── cli/
-│   ├── __init__.py
-│   └── cli.py               # 命令行交互版
-├── docs/
-│   ├── 用户指南.md
-│   └── 开发手册.md
-└── README.md
+#  S-DES 加密工具项目结构
+S_DES/     
+├── sdes/   
+│   └── sdes.py              # S-DES 算法核心  
+├── gui/  
+│   └── gui.py               # 中文图形界面  
+├── cli/  
+│   └── cli.py               # 命令行交互版  
+└── README.md 
 
 
 
-# -# S-DES 加密工具 用户指南
+#  S-DES 加密工具 用户指南
 
 ## 一、简介
 本工具为简化版 DES（S-DES）算法的演示与实验程序，支持：
